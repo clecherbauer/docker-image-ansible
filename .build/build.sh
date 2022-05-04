@@ -15,3 +15,8 @@ pip install jmespath ansible
 # sshpass is required to provision using ssh-copy-id
 # vim is required for ansible-vault
 apt update && apt install -y sshpass vim && apt-get clean
+
+if [ ! -d /.ansible ]; then
+  mkdir /.ansible
+fi
+chmod 777 /.ansible
